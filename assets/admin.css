@@ -1,0 +1,17 @@
+/**
+ * MShahbaz Login Branding - Admin CSS
+ * Minor styling for the settings page. Scoped to .mslb-settings-wrap so it
+ * cannot leak into or affect any other admin screen.
+ */
+
+.mslb-settings-wrap .mslb-preview-wrap {
+	margin-bottom: 10px;
+}
+
+.mslb-settings-wrap #mslb-logo-preview {
+	display: block;
+	border: 1px solid #dcdcde;
+	background: #f6f7f7;
+	padding: 12px;
+	border-radius: 4px;
+}
